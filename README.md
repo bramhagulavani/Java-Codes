@@ -44,6 +44,7 @@ java FirstProgram
 | [0004-median-of-two-sorted-arrays](https://github.com/bramhagulavani/Java-Codes/tree/master/0004-median-of-two-sorted-arrays) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/bramhagulavani/Java-Codes/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0189-rotate-array](https://github.com/bramhagulavani/Java-Codes/tree/master/0189-rotate-array) |
+| [0414-third-maximum-number](https://github.com/bramhagulavani/Java-Codes/tree/master/0414-third-maximum-number) |
 | [0748-shortest-completing-word](https://github.com/bramhagulavani/Java-Codes/tree/master/0748-shortest-completing-word) |
 | [1002-find-common-characters](https://github.com/bramhagulavani/Java-Codes/tree/master/1002-find-common-characters) |
 | [1260-shift-2d-grid](https://github.com/bramhagulavani/Java-Codes/tree/master/1260-shift-2d-grid) |
@@ -192,6 +193,7 @@ java FirstProgram
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/bramhagulavani/Java-Codes/tree/master/0389-find-the-difference) |
+| [0414-third-maximum-number](https://github.com/bramhagulavani/Java-Codes/tree/master/0414-third-maximum-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/bramhagulavani/Java-Codes/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1859-sorting-the-sentence](https://github.com/bramhagulavani/Java-Codes/tree/master/1859-sorting-the-sentence) |
 | [2418-sort-the-people](https://github.com/bramhagulavani/Java-Codes/tree/master/2418-sort-the-people) |
