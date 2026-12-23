@@ -44,6 +44,7 @@ java FirstProgram
 | [0004-median-of-two-sorted-arrays](https://github.com/bramhagulavani/Java-Codes/tree/master/0004-median-of-two-sorted-arrays) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/bramhagulavani/Java-Codes/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0189-rotate-array](https://github.com/bramhagulavani/Java-Codes/tree/master/0189-rotate-array) |
+| [0349-intersection-of-two-arrays](https://github.com/bramhagulavani/Java-Codes/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/bramhagulavani/Java-Codes/tree/master/0414-third-maximum-number) |
 | [0748-shortest-completing-word](https://github.com/bramhagulavani/Java-Codes/tree/master/0748-shortest-completing-word) |
 | [1002-find-common-characters](https://github.com/bramhagulavani/Java-Codes/tree/master/1002-find-common-characters) |
@@ -62,6 +63,7 @@ java FirstProgram
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/bramhagulavani/Java-Codes/tree/master/0004-median-of-two-sorted-arrays) |
 | [0069-sqrtx](https://github.com/bramhagulavani/Java-Codes/tree/master/0069-sqrtx) |
+| [0349-intersection-of-two-arrays](https://github.com/bramhagulavani/Java-Codes/tree/master/0349-intersection-of-two-arrays) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -163,6 +165,7 @@ java FirstProgram
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/bramhagulavani/Java-Codes/tree/master/0189-rotate-array) |
+| [0349-intersection-of-two-arrays](https://github.com/bramhagulavani/Java-Codes/tree/master/0349-intersection-of-two-arrays) |
 | [0541-reverse-string-ii](https://github.com/bramhagulavani/Java-Codes/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/bramhagulavani/Java-Codes/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0680-valid-palindrome-ii](https://github.com/bramhagulavani/Java-Codes/tree/master/0680-valid-palindrome-ii) |
@@ -192,6 +195,7 @@ java FirstProgram
 ## Sorting
 |  |
 | ------- |
+| [0349-intersection-of-two-arrays](https://github.com/bramhagulavani/Java-Codes/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/bramhagulavani/Java-Codes/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/bramhagulavani/Java-Codes/tree/master/0414-third-maximum-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/bramhagulavani/Java-Codes/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -201,6 +205,7 @@ java FirstProgram
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/bramhagulavani/Java-Codes/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0349-intersection-of-two-arrays](https://github.com/bramhagulavani/Java-Codes/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/bramhagulavani/Java-Codes/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/bramhagulavani/Java-Codes/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/bramhagulavani/Java-Codes/tree/master/0409-longest-palindrome) |
