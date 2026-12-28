@@ -47,6 +47,7 @@ java FirstProgram
 | [0349-intersection-of-two-arrays](https://github.com/bramhagulavani/Java-Codes/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/bramhagulavani/Java-Codes/tree/master/0414-third-maximum-number) |
 | [0561-array-partition](https://github.com/bramhagulavani/Java-Codes/tree/master/0561-array-partition) |
+| [0704-binary-search](https://github.com/bramhagulavani/Java-Codes/tree/master/0704-binary-search) |
 | [0748-shortest-completing-word](https://github.com/bramhagulavani/Java-Codes/tree/master/0748-shortest-completing-word) |
 | [1002-find-common-characters](https://github.com/bramhagulavani/Java-Codes/tree/master/1002-find-common-characters) |
 | [1260-shift-2d-grid](https://github.com/bramhagulavani/Java-Codes/tree/master/1260-shift-2d-grid) |
@@ -65,6 +66,7 @@ java FirstProgram
 | [0004-median-of-two-sorted-arrays](https://github.com/bramhagulavani/Java-Codes/tree/master/0004-median-of-two-sorted-arrays) |
 | [0069-sqrtx](https://github.com/bramhagulavani/Java-Codes/tree/master/0069-sqrtx) |
 | [0349-intersection-of-two-arrays](https://github.com/bramhagulavani/Java-Codes/tree/master/0349-intersection-of-two-arrays) |
+| [0704-binary-search](https://github.com/bramhagulavani/Java-Codes/tree/master/0704-binary-search) |
 ## Divide and Conquer
 |  |
 | ------- |
